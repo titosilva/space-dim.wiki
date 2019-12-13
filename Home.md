@@ -9,7 +9,7 @@ The files SpacesObjBasics.c and SpacesObjBasics.h contained in the SpacesObj fol
 The files contained in the folder SpacesObjTransform are made to implement some transformations, like rotations and translations.
 ***
 ## SpacesObjForSFML
-This folder contains functions used with the SFML API, that makes easier the drawings. There are to sets of files, the 3d and 2d. The 3d version contains a class with functions used to draw many three dimensional objects at the same time using a simple perspective(no light, shadows, or anything, just the points and edges). The 2d version contais class with functions to draw one two dimensional object at time.
+This folder contains functions used with the SFML API, that makes easier the drawings. There are two sets of files, the 3d version and 2d version. The 3d version contains a class with functions used to draw many three dimensional objects at the same time using a simple perspective(no light, shadows, or anything, just the points and edges). The 2d version contais class with functions to draw one two dimensional object at time.
 ***
 Hope you enjoy!
 > Psalm 19
